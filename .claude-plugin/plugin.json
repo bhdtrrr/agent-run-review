@@ -1,0 +1,6 @@
+{
+  "name": "agent-run-review",
+  "version": "0.1.0",
+  "description": "记录 Raisa Agent 的工具调用与适配步骤，汇总 skill 激活、重试、流程检查和人工介入。",
+  "keywords": ["raisa", "agent", "evaluation", "flagos", "operator-adapt"]
+}
