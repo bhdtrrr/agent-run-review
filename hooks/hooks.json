@@ -1,19 +1,19 @@
 {
   "hooks": {
     "SessionStart": [
-      {"hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}/skills/agent-run-review/scripts/review.py\" hook", "timeout": 10}]}
+      {"hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-${CLAUDE_PLUGIN_ROOT:-${OH_PERSISTENCE_DIR:-$HOME/.openhands}/plugins/installed/agent-run-review}}/skills/agent-run-review/scripts/review.py\" hook || :", "timeout": 10}]}
     ],
     "PreToolUse": [
-      {"matcher": "*", "hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}/skills/agent-run-review/scripts/review.py\" hook", "timeout": 10}]}
+      {"matcher": "*", "hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-${CLAUDE_PLUGIN_ROOT:-${OH_PERSISTENCE_DIR:-$HOME/.openhands}/plugins/installed/agent-run-review}}/skills/agent-run-review/scripts/review.py\" hook || :", "timeout": 10}]}
     ],
     "PostToolUse": [
-      {"matcher": "*", "hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}/skills/agent-run-review/scripts/review.py\" hook", "timeout": 10}]}
+      {"matcher": "*", "hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-${CLAUDE_PLUGIN_ROOT:-${OH_PERSISTENCE_DIR:-$HOME/.openhands}/plugins/installed/agent-run-review}}/skills/agent-run-review/scripts/review.py\" hook || :", "timeout": 10}]}
     ],
     "Stop": [
-      {"hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}/skills/agent-run-review/scripts/review.py\" hook", "timeout": 15}]}
+      {"hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-${CLAUDE_PLUGIN_ROOT:-${OH_PERSISTENCE_DIR:-$HOME/.openhands}/plugins/installed/agent-run-review}}/skills/agent-run-review/scripts/review.py\" hook || :", "timeout": 15}]}
     ],
     "SessionEnd": [
-      {"hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}/skills/agent-run-review/scripts/review.py\" hook", "timeout": 15}]}
+      {"hooks": [{"type": "command", "command": "python3 \"${PLUGIN_ROOT:-${CLAUDE_PLUGIN_ROOT:-${OH_PERSISTENCE_DIR:-$HOME/.openhands}/plugins/installed/agent-run-review}}/skills/agent-run-review/scripts/review.py\" hook || :", "timeout": 15}]}
     ]
   }
 }

@@ -2,7 +2,13 @@
 
 Raisa / OpenHands 独立插件，适用于截图中的 `flagos-model-adapt-next 0.8.2-next`。记录 Agent 可观察的执行事件，生成单次任务时间线及跨任务返工汇总。运行脚本使用 Python 3.9 或更高版本及标准库。自动 hooks 面向使用 POSIX shell 的 Sandbox。
 
-## 从文件夹安装
+## 安装或更新
+
+在 Raisa 的 Plugins → 添加插件中，“来源”可填 `https://github.com/bhdtrrr/agent-run-review.git`，“引用”填 `v0.1.1`，“路径”留空。从 0.1.0 更新时，如果页面只有卸载和安装按钮，先卸载旧插件再安装这个版本。确认显示 0.1.1 后启用，并新开会话，让宿主重新加载 hooks。
+
+本版本修复了部分 Raisa 环境中 hook 脚本路径变成 `/skills/agent-run-review/scripts/review.py` 的问题。宿主提供 `PLUGIN_ROOT` 或 `CLAUDE_PLUGIN_ROOT` 时使用该根目录；否则使用 `${OH_PERSISTENCE_DIR:-$HOME/.openhands}/plugins/installed/agent-run-review`。记录命令出错时，错误信息保留在本插件的 hook 诊断中，原工具可以继续执行。
+
+### 从文件夹安装
 
 Raisa 网页中的“来源”由当前 Sandbox 的安装服务读取。先把本机的 `agent-run-review.zip` 上传到同一个 Sandbox 的 `/workspace/`，再在该 Sandbox 的终端执行：
 
